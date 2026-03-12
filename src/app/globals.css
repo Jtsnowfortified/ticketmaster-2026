@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tm-blue: #026CDF;
+  --tm-dark-blue: #01285E;
+  --tm-red: #E60000;
+  --tm-bg: #FFFFFF;
+  --tm-bg-secondary: #F5F7FA;
+  --tm-text: #1A1A2E;
+  --tm-text-secondary: #6B7280;
+  --tm-border: #E5E7EB;
+  --tm-card-bg: #FFFFFF;
+}
+
+.dark {
+  --tm-bg: #0F0F1A;
+  --tm-bg-secondary: #1A1A2E;
+  --tm-text: #F9FAFB;
+  --tm-text-secondary: #9CA3AF;
+  --tm-border: #374151;
+  --tm-card-bg: #1F2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Avenir Next", "Helvetica Neue", sans-serif;
+  background-color: var(--tm-bg);
+  color: var(--tm-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--tm-border);
+  border-radius: 3px;
+}
+
+/* Aurora component overrides for dark mode */
+.dark [class*="Header__"] {
+  background-color: #1A1A2E !important;
+}
